@@ -17,3 +17,7 @@ resource "azurerm_resource_group" "rgs" {
   name     = "rgA"
   location = "West Europe"
 }
+resource "azurerm_resource_group" "rgt" {
+  name     = "rgB"
+  location = "West Europe"
+}
